@@ -167,6 +167,8 @@ section{padding:22px 0}
 .botao:active{transform:translateY(2px);box-shadow:0 2px 0 var(--px-azuki-dark)}
 .botao.claro{background:var(--paper);color:var(--azuki);border:2px solid var(--azuki);box-shadow:0 4px 0 var(--line)}
 .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.card{display:flex;flex-direction:column;align-items:flex-start}
+.card .acoes{margin-top:auto}
 .acoes.centro{justify-content:center;margin-top:24px}
 
 .notas{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
