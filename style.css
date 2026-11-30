@@ -154,6 +154,9 @@ section{padding:22px 0}
 .icone.verde{background:var(--matcha-soft)}
 .icone.azuki{background:var(--azuki-soft)}
 .icone .px{width:30px;height:auto}
+.icone img{width:100%;height:100%;border-radius:inherit;display:block;object-fit:cover}
+.icone.app{overflow:hidden;background:none}
+.icone.app.pixel img{image-rendering:pixelated}
 .card.vazio{border-style:dashed;background:transparent;box-shadow:none;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-height:230px}
 .card.vazio::before{display:none}
 .card.vazio .mao{font-size:1.55rem;color:var(--ink-soft);margin:10px 0 0;line-height:1.2}
